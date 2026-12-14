@@ -1,6 +1,17 @@
-.venv/
-__pycache__/
-*.pyc
+# Dati: sensibile
 .env
-.ipynb_checkpoints/
+
+
+# Dati: non pubblicare senza conferma che sia consentito
+jobs.jsonl
+data/
 raw_data/
+
+# Risultati generati dall'esecuzione locale
+output/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
