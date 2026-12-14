@@ -2,7 +2,7 @@
 
 Un *quality gate* per gli annunci di lavoro: **prima della consegna** segnala gli annunci la cui classificazione (`taxonomy_name`) non è coerente con il testo. Segnala, non corregge.
 
-Notebook: [`clean_vacancy.ipynb`](clean_vacancy.ipynb) (un solo file, in italiano, con i risultati salvati).
+Notebook: [`clean_vacancy.ipynb`](clean_vacancy.ipynb).
 
 ## Problema e perché
 Un annuncio con la classe sbagliata finisce nelle ricerche, nei filtri e nelle statistiche di mercato sbagliati, e nessuna regola formale lo vede: serve capire il testo. Ho scelto la classificazione perché è un errore **semantico**, **misurabile** con una revisione a campione, e perché il modello segnala e una persona decide.
