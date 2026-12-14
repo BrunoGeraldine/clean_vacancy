@@ -48,5 +48,3 @@ Integrazione dopo classificazione e arricchimento, prima della consegna, per lot
 3. Revisione di almeno 100 annunci con due revisori, per misurare davvero l'effetto.
 4. Embeddings multilingue (italiano, spagnolo, inglese) o classificazione gerarchica; XGBoost solo come secondo livello su metadati e probabilità.
 
-## Dati
-`jobs.jsonl` **non è nel repository**. Le uscite del notebook contengono estratti di annunci: tengo il repository privato finché non è confermato che si possono pubblicare.
