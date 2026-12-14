@@ -33,7 +33,6 @@ Un annuncio con la classe sbagliata finisce nelle ricerche, nei filtri e nelle s
 **Conclusione:** il problema principale non sono gli annunci sbagliati ma una **tassonomia con livelli di dettaglio misti** (aree generiche come `sales` accanto a ruoli specifici come `salesAssistant`). Nessun modello migliora in modo chiaro: tengo la regressione logistica (più veloce, con probabilità). Alzare la soglia non migliora la precisione; la frequenza della coppia di classi sì (4 casi non ambigui con coppia rara, contro mediana 35,5 degli ambigui).
 
 ## Limiti
-- Nessuna verità di riferimento: l'accordo con l'etichetta **non** è accuratezza e la precisione è una stima su **30 casi**, con intervallo ampio.
 - La revisione ha un solo revisore ed è stata assistita da un modello linguistico; i casi non ambigui sono solo 4, quindi le diagnosi sono indizi.
 - 1.193 classi con meno di 30 esempi sono escluse (13,2% degli annunci non valutati).
 - Non misuro gli errori che il modello non segnala, né quelli sistematici che riproduce.
