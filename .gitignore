@@ -1,0 +1,14 @@
+# Dados e resultados gerados (nunca no repositório)
+*.jsonl
+*.csv
+*.parquet
+checkpoint/
+output/
+data/
+rawdata/
+
+# Ambiente
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
